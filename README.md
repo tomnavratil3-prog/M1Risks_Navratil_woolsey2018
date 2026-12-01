@@ -1,5 +1,17 @@
-"How many homes that were burned in the Woolsey fire have been rebuilt within 5 years since the fire?"
-# Woolsey Fire in Los Angeles County, California, USA
+# Woolsey Fire Rebuilding
 
-## My question
-Does anyone have information on the number of homes that were burned in the Woolsey fire, and how many of those homes have been rebuilt within 1 year since the fire?# M1Risks_Navratil_woolsey2018
+## Your question
+What percentage of structures destroyed in the Woolsey Fire were rebuilt within five years?
+
+## Why it matters
+Knowing how many structures were rebuilt helps describe community recovery after the fire.
+
+## Your hypothesis
+I hypothesize that 60% of the structures destroyed in the Woolsey Fire were rebuilt within five years.
+
+## Independent source
+I will compare my answer with building assessment records from Los Angeles and Ventura counties.
+
+# Context
+On November 8, 2018, a loose guy wire on a Southern California Edison power line sparked the Woolsey Fire, which burned 96,949 acres in Los Angeles and Ventura counties. The fire destroyed 1,643 structures and damaged 341 others. There were three fatalities and 295 injuries. The fire caused an estimated $6 billion in damages, making it one of the most destructive wildfires in California history. The fire was 100% contained on November 21, 2018.
+![](/Users/tomnavratil/Desktop/Screenshot 2026-12-01 at 10.32.39 AM.png)
