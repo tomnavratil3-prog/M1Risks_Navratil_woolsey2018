@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d9c8c74a-adb3-4982-ab9b-abaeba58f5e7" name="Changes" comment="Update 12/1 10:36">
-      <change afterPath="$PROJECT_DIR$/CALFIRE.geojson" afterDir="false" />
+    <list default="true" id="d9c8c74a-adb3-4982-ab9b-abaeba58f5e7" name="Changes" comment="Code is included. Checking how it looks on github">
+      <change afterPath="$PROJECT_DIR$/Woolsey2018.ipynb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/WoolseyFire.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/WoolseyFire.ipynb" afterDir="false" />
     </list>
@@ -22,8 +22,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Jupyter Notebook" />
         <option value="Markdown File" />
+        <option value="Jupyter Notebook" />
       </list>
     </option>
   </component>
@@ -44,61 +44,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000000150760957" />
-      <entry key="S2" value="1.0289992918764124" />
-      <entry key="S5" value="1.3624588820661765" />
-      <entry key="S10" value="1.8493059614578944" />
-      <entry key="S30" value="2.502451536990497" />
-      <entry key="S60" value="2.7345436410658435" />
-      <entry key="M2" value="2.910096883632281" />
-      <entry key="M5" value="3.484407056065975" />
-      <entry key="M10" value="4.78466638333646" />
-      <entry key="M15" value="7.179781162934142" />
-      <entry key="M30" value="25.466050456453342" />
-      <entry key="H1" value="74.91208864372345" />
-      <entry key="H2" value="139.0331730177111" />
-      <entry key="H4" value="192.2198094530718" />
-      <entry key="D1" value="253.4198235636587" />
-      <entry key="W1" value="265.8633954061645" />
+      <entry key="MS100" value="1.0006953370100236" />
+      <entry key="MS500" value="1.2369824248586705" />
+      <entry key="S2" value="1.936684088367925" />
+      <entry key="S5" value="2.43109903276775" />
+      <entry key="S10" value="2.6825123899470507" />
+      <entry key="S30" value="2.9284297098860006" />
+      <entry key="S60" value="3.240420327473569" />
+      <entry key="M2" value="3.91816517335856" />
+      <entry key="M5" value="6.260873484945093" />
+      <entry key="M10" value="9.318954607259021" />
+      <entry key="M15" value="11.388229306519673" />
+      <entry key="M30" value="18.485101109601015" />
+      <entry key="H1" value="45.97271940049772" />
+      <entry key="H2" value="108.04253182459709" />
+      <entry key="H4" value="182.08663834717237" />
+      <entry key="D1" value="291.9866319641963" />
+      <entry key="W1" value="317.51047086012375" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
       <entry key="S5" value="0.0" />
-      <entry key="S10" value="5.708468357322301E-292" />
-      <entry key="S30" value="8.295448395852172E-98" />
-      <entry key="S60" value="2.8801820074176214E-49" />
-      <entry key="M2" value="5.3667327187196465E-25" />
-      <entry key="M5" value="1.958321475799739E-10" />
-      <entry key="M10" value="1.3994003986707125E-5" />
-      <entry key="M15" value="5.807127064843719E-4" />
-      <entry key="M30" value="0.024097981377791216" />
-      <entry key="H1" value="0.15523524528209195" />
-      <entry key="H2" value="0.3939990422349936" />
-      <entry key="H4" value="0.6276934301352773" />
-      <entry key="D1" value="0.925318539817537" />
-      <entry key="W1" value="0.9889730710460941" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="3.664705038376101E-166" />
+      <entry key="S60" value="1.9143419335051154E-83" />
+      <entry key="M2" value="4.375319340922557E-42" />
+      <entry key="M5" value="2.860249395750943E-17" />
+      <entry key="M10" value="5.348129949572055E-9" />
+      <entry key="M15" value="3.0582146718106293E-6" />
+      <entry key="M30" value="0.0017487751919016427" />
+      <entry key="H1" value="0.041818359507537456" />
+      <entry key="H2" value="0.20449537771680204" />
+      <entry key="H4" value="0.4522116514606858" />
+      <entry key="D1" value="0.8761066120327812" />
+      <entry key="W1" value="0.9812820421178703" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.8235910172675731" />
-      <entry key="MS500" value="0.9619276016311239" />
-      <entry key="S2" value="1.019138763074891" />
-      <entry key="S5" value="1.3575307537107573" />
-      <entry key="S10" value="1.846116835593263" />
-      <entry key="S30" value="2.50106151092902" />
-      <entry key="S60" value="2.733790294938984" />
-      <entry key="M2" value="2.909695685856513" />
-      <entry key="M5" value="3.4838349223251504" />
-      <entry key="M10" value="4.783147422638667" />
-      <entry key="M15" value="7.178395277870562" />
-      <entry key="M30" value="25.487614893425476" />
-      <entry key="H1" value="75.06399133241173" />
-      <entry key="H2" value="139.42390074334938" />
-      <entry key="H4" value="192.84512049704168" />
-      <entry key="D1" value="254.34459053339685" />
-      <entry key="W1" value="266.85228501523966" />
+      <entry key="MS100" value="0.9081634462896194" />
+      <entry key="MS500" value="1.214142698857453" />
+      <entry key="S2" value="1.9276967711352722" />
+      <entry key="S5" value="2.4264308740396947" />
+      <entry key="S10" value="2.6798952752101037" />
+      <entry key="S30" value="2.927462850428385" />
+      <entry key="S60" value="3.23987362052517" />
+      <entry key="M2" value="3.917731712017574" />
+      <entry key="M5" value="6.25956903100277" />
+      <entry key="M10" value="9.317112551487494" />
+      <entry key="M15" value="11.386456559018901" />
+      <entry key="M30" value="18.485367681834788" />
+      <entry key="H1" value="46.01282568228144" />
+      <entry key="H2" value="108.24486280808823" />
+      <entry key="H4" value="182.53688164864" />
+      <entry key="D1" value="292.86217127119556" />
+      <entry key="W1" value="318.4916635683763" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -128,29 +128,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.research_prompt.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "/Users/tomnavratil/PycharmProjects/M1Risks_Navratil_woolsey2018",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "project.propVCSSupport.Confirmation",
-    "studio.ml.bot.history.legacyLocationsMigrated": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.research_prompt.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/tomnavratil/PycharmProjects/M1Risks_Navratil_woolsey2018&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.Confirmation&quot;,
+    &quot;studio.ml.bot.history.legacyLocationsMigrated&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -206,7 +206,11 @@
       <workItem from="1796042044334" duration="691000" />
       <workItem from="1796049359429" duration="660000" />
       <workItem from="1796066015568" duration="3773000" />
-      <workItem from="1796116323852" duration="6811000" />
+      <workItem from="1796116323852" duration="7251000" />
+      <workItem from="1796123765769" duration="59000" />
+      <workItem from="1796123837835" duration="57000" />
+      <workItem from="1796143065463" duration="119000" />
+      <workItem from="1796287523790" duration="6646000" />
     </task>
     <task id="LOCAL-00001" summary="Update 12/1 10:36">
       <option name="closed" value="true" />
@@ -216,7 +220,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796117818608</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Code is included. Checking how it looks on github">
+      <option name="closed" value="true" />
+      <created>1796123480548</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796123480548</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -235,7 +247,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Update 12/1 10:36" />
-    <option name="LAST_COMMIT_MESSAGE" value="Update 12/1 10:36" />
+    <MESSAGE value="Code is included. Checking how it looks on github" />
+    <option name="LAST_COMMIT_MESSAGE" value="Code is included. Checking how it looks on github" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
